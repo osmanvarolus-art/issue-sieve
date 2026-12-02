@@ -74,8 +74,6 @@ A token raises that limit. The token is only sent to api.github.com.
 - Duplicate detection compares open issues only. It misses duplicates of closed issues.
 - The accuracy numbers come from one repo and one pair of classes. "Low effort" has no labelled benchmark yet.
 
-MIT licence.
-
 ---
 
 ## License and ownership
